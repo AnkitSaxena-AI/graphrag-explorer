@@ -1,0 +1,12 @@
+# --- App runtime dependencies (keep LEAN for fast Streamlit Cloud deploys) ---
+streamlit>=1.33
+langchain-groq>=0.1.9        # pulls langchain-core; the default LLM provider
+langchain-core>=0.2.0
+networkx>=3.2                # knowledge graph + Louvain communities
+scikit-learn>=1.3.0          # TF-IDF embeddings (lightweight, no torch)
+numpy>=1.24
+pyvis>=0.3.2                 # interactive graph visualisation
+python-dotenv>=1.0.0         # load local .env
+
+# Heavier / optional extras live in requirements-optional.txt
+# (sentence-transformers, langchain-google-genai) so the deploy stays slim.

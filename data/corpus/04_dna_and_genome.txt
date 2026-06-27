@@ -1,0 +1,11 @@
+DNA, Genes, and the Human Genome
+
+Deoxyribonucleic acid, known as DNA, is the molecule that stores genetic information in living cells. In 1953, James Watson and Francis Crick described the double helix structure of DNA. Their model relied on X-ray diffraction images produced by Rosalind Franklin and Maurice Wilkins at King's College London. Franklin's image, known as Photo 51, was critical evidence for the helical structure. Watson, Crick, and Wilkins received the Nobel Prize in Physiology or Medicine in 1962, but Franklin had died in 1958 and could not be awarded.
+
+DNA is made of four chemical bases: adenine, thymine, guanine, and cytosine. The sequence of these bases encodes genes, and genes provide the instructions for building proteins. The process of reading a gene to build a protein involves messenger RNA, a molecule that carries genetic instructions out of the cell nucleus.
+
+The Human Genome Project was an international effort to read the entire sequence of human DNA. The project began in 1990 and was largely completed in 2003. Francis Collins led the public Human Genome Project at the National Institutes of Health. A private company called Celera Genomics, led by Craig Venter, raced the public effort using a method called shotgun sequencing. The Human Genome Project produced the first reference map of all human genes.
+
+DNA sequencing technology has advanced rapidly since then. Modern sequencing machines can read a person's genome in a single day, enabling personalized medicine. Analyzing these enormous datasets requires bioinformatics, a field that combines biology with computer science and statistics. Bioinformatics uses algorithms and increasingly machine learning to find patterns in genetic data.
+
+Understanding DNA underpins much of modern biotechnology. Gene editing tools like CRISPR rewrite DNA sequences, and messenger RNA vaccines use the cell's own protein-building machinery. The structure that Watson, Crick, and Franklin helped reveal is the foundation for genetics, medicine, and the biotechnology industry.

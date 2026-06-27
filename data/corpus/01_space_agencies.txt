@@ -1,0 +1,13 @@
+Space Agencies and Their Organization
+
+NASA, the National Aeronautics and Space Administration, is the civilian space agency of the United States. NASA was founded in 1958 in response to the launch of Sputnik by the Soviet Union. NASA operates several field centers. The Jet Propulsion Laboratory, known as JPL, is a federally funded research center managed by Caltech for NASA. JPL builds and operates robotic spacecraft, including the Mars rovers. The Johnson Space Center in Houston manages human spaceflight and trains astronauts. The Kennedy Space Center in Florida is the main launch site for NASA missions.
+
+The European Space Agency, known as ESA, is an intergovernmental organization founded in 1975. ESA is headquartered in Paris and includes member states across Europe. ESA collaborates with NASA on many missions, including the International Space Station and the James Webb Space Telescope. The European Molecular Biology Laboratory, EMBL, is a separate European research organization, but ESA and EMBL both represent large multinational European science efforts.
+
+Roscosmos is the state space corporation of Russia and the successor to the Soviet space program. Roscosmos operates the Soyuz spacecraft, which carried astronauts and cosmonauts to the International Space Station for many years. The Soviet space program achieved the first artificial satellite, Sputnik, in 1957, and the first human in space, Yuri Gagarin, in 1961.
+
+SpaceX is a private American aerospace company founded by Elon Musk in 2002. SpaceX developed the Falcon 9 rocket and the Crew Dragon spacecraft. NASA contracts SpaceX to carry astronauts to the International Space Station under the Commercial Crew Program. SpaceX is based in California and competes with traditional aerospace contractors.
+
+The China National Space Administration, CNSA, runs China's space program, including the Tiangong space station and the Chang'e lunar missions. The Indian Space Research Organisation, ISRO, runs India's space program and operated the Chandrayaan lunar missions and the Mangalyaan Mars orbiter.
+
+These agencies cooperate and compete. NASA, ESA, Roscosmos, the Canadian Space Agency, and the Japanese agency JAXA are the principal partners of the International Space Station.

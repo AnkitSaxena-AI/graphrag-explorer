@@ -1,0 +1,13 @@
+Human Spaceflight
+
+The Apollo program was a NASA project that landed humans on the Moon. Apollo 11 landed on the Moon in 1969, and Neil Armstrong became the first person to walk on the lunar surface. Buzz Aldrin joined Armstrong on the surface, while Michael Collins orbited above in the command module. The Apollo program used the Saturn V rocket, designed under the direction of Wernher von Braun. The Saturn V remains one of the most powerful rockets ever flown.
+
+After Apollo, NASA developed the Space Shuttle, a reusable spacecraft that flew from 1981 to 2011. The Space Shuttle carried satellites, science experiments, and crew, and it helped build the International Space Station. The Space Shuttle Columbia and the Space Shuttle Challenger were both lost in accidents, which reshaped NASA safety culture.
+
+The International Space Station, abbreviated ISS, is a large orbiting laboratory. The ISS was assembled in orbit starting in 1998 and is operated by NASA, Roscosmos, ESA, JAXA, and the Canadian Space Agency. Astronauts live aboard the ISS for months at a time, conducting experiments in biology, physics, and medicine in microgravity. For years, the Russian Soyuz spacecraft was the only way to reach the ISS after the Space Shuttle retired.
+
+In 2020, the SpaceX Crew Dragon carried NASA astronauts to the ISS, the first crewed orbital launch from American soil since the Space Shuttle. Crew Dragon launches on the Falcon 9 rocket built by SpaceX. This mission, called Demo-2, restored independent American access to the ISS and validated the Commercial Crew Program.
+
+The Artemis program is NASA's effort to return humans to the Moon and eventually send astronauts to Mars. Artemis uses the Space Launch System rocket and the Orion spacecraft. Artemis aims to land the first woman and the next man near the lunar south pole.
+
+Astronauts aboard the ISS study how microgravity affects the human body, including bone density, muscle loss, and gene expression. These biology experiments connect spaceflight to medical research on Earth.

@@ -1,0 +1,13 @@
+A Short History of Artificial Intelligence
+
+Artificial intelligence is the field of building machines that can perform tasks requiring human-like reasoning. In 1950, Alan Turing proposed the Turing Test as a way to judge whether a machine could think. The term artificial intelligence was coined at the Dartmouth workshop in 1956, which is often called the founding event of the field.
+
+Early AI used hand-written rules, but a different approach drew inspiration from the brain. An artificial neural network is a model made of simple connected units, loosely modeled on neurons. In 1958, Frank Rosenblatt built the perceptron, an early neural network. Progress stalled for years until researchers developed the backpropagation algorithm for training multi-layer networks.
+
+The modern era of deep learning began around 2012. A neural network called AlexNet, built by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton, won the ImageNet image-recognition competition by a wide margin. AlexNet showed that deep neural networks trained on large datasets and graphics processing units could outperform older methods. Geoffrey Hinton, Yann LeCun, and Yoshua Bengio are often called the godfathers of deep learning, and the three shared the Turing Award in 2018.
+
+In 2017, researchers at Google introduced the transformer architecture in a paper titled Attention Is All You Need. The transformer uses a mechanism called attention to process sequences of words in parallel. Transformers became the foundation for large language models. Google built a model called BERT, and the company OpenAI built the GPT series of models. These large language models are trained on enormous amounts of text and can write, translate, and answer questions.
+
+DeepMind is an AI research company founded in London in 2010 by Demis Hassabis, Shane Legg, and Mustafa Suleyman. Google acquired DeepMind in 2014. DeepMind built AlphaGo, a program that defeated the world champion Lee Sedol at the game of Go in 2016. AlphaGo combined deep neural networks with reinforcement learning and tree search.
+
+These advances in deep learning, transformers, and reinforcement learning are not limited to games and language. The same techniques are now transforming biology, medicine, and space exploration.

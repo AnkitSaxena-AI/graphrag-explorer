@@ -1,0 +1,12 @@
+# --- Optional extras (NOT needed to run the demo) ---
+# Higher-quality semantic embeddings. Downloads all-MiniLM-L6-v2 from
+# HuggingFace on first run, so it runs on your machine rather than a slim
+# cloud deploy. Enable with GRAPHRAG_EMBEDDINGS=sentence-transformers.
+sentence-transformers>=2.2.0
+
+# Gemini provider fallback. Enable with GRAPHRAG_PROVIDER=gemini + GOOGLE_API_KEY.
+langchain-google-genai>=1.0.0
+
+# Alternative community-detection backend (NetworkX's built-in Louvain is used
+# by default, so this is only a fallback for very old NetworkX versions).
+python-louvain>=0.16

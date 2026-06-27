@@ -1,0 +1,4 @@
+# --- Development / regeneration dependencies ---
+-r requirements.txt
+pytest>=7.4
+matplotlib>=3.6        # only to regenerate the static graph figures in assets/

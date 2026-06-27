@@ -1,0 +1,13 @@
+CRISPR and Gene Editing
+
+CRISPR is a gene-editing technology that allows scientists to change DNA with great precision. The full name is CRISPR-Cas9. CRISPR refers to repeated sequences found in bacteria, and Cas9 is an enzyme that cuts DNA. Bacteria naturally use CRISPR as an immune system to destroy invading viruses.
+
+In 2012, Jennifer Doudna of the University of California, Berkeley, and Emmanuelle Charpentier showed that CRISPR-Cas9 could be programmed to cut any chosen DNA sequence. This discovery turned a bacterial defense system into a general tool for editing genes. Doudna and Charpentier received the Nobel Prize in Chemistry in 2020 for developing this method of genome editing.
+
+Feng Zhang, a scientist at the Broad Institute of MIT and Harvard, demonstrated that CRISPR-Cas9 works in human and other mammalian cells. This led to a long patent dispute between the University of California and the Broad Institute over who invented key applications of CRISPR.
+
+CRISPR works by using a guide RNA to direct the Cas9 enzyme to a specific location in the genome. Once there, Cas9 cuts the DNA, and the cell's repair machinery can disable a gene or insert a new sequence. Because guide RNA can be designed for almost any target, CRISPR is far cheaper and easier than earlier gene-editing methods.
+
+CRISPR has many applications. In medicine, CRISPR therapies aim to treat genetic diseases such as sickle cell anemia and beta thalassemia by editing a patient's own cells. In agriculture, CRISPR can produce crops that resist disease or drought. Researchers also use CRISPR to study gene function by switching genes on or off.
+
+Gene editing raises ethical questions, especially when applied to human embryos, because such edits could be inherited by future generations. The scientific community has called for caution and oversight. CRISPR depends on a deep understanding of DNA, the molecule whose double helix structure was revealed by Watson, Crick, and Franklin, and it stands alongside messenger RNA technology as a pillar of modern biotechnology.

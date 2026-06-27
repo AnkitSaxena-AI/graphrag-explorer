@@ -1,0 +1,2886 @@
+{
+  "nodes": [
+    {
+      "key": "nasa",
+      "display": "NASA",
+      "type": "Organization",
+      "description": "The civilian space agency of the United States, founded in 1958.",
+      "mentions": 29,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::0",
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::1",
+        "02_human_spaceflight::2",
+        "03_mars_exploration::0",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "jet propulsion laboratory",
+      "display": "Jet Propulsion Laboratory",
+      "type": "Organization",
+      "description": "NASA centre managed by Caltech that builds robotic spacecraft and Mars rovers.",
+      "mentions": 4,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::0",
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "key": "sputnik",
+      "display": "Sputnik",
+      "type": "Mission",
+      "description": "The first artificial satellite, launched by the Soviet Union in 1957.",
+      "mentions": 3,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::0",
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "key": "mars",
+      "display": "Mars",
+      "type": "Place",
+      "description": "The fourth planet, explored by NASA rovers.",
+      "mentions": 18,
+      "community": 4,
+      "chunks": [
+        "01_space_agencies::0",
+        "01_space_agencies::3",
+        "02_human_spaceflight::2",
+        "03_mars_exploration::0",
+        "03_mars_exploration::1",
+        "03_mars_exploration::2",
+        "03_mars_exploration::3",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "esa",
+      "display": "ESA",
+      "type": "Organization",
+      "description": "The European Space Agency, an intergovernmental organisation founded in 1975.",
+      "mentions": 12,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "key": "international space station",
+      "display": "International Space Station",
+      "type": "Place",
+      "description": "Orbiting laboratory operated by an international partnership.",
+      "mentions": 26,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "key": "embl",
+      "display": "EMBL",
+      "type": "Organization",
+      "description": "The European Molecular Biology Laboratory.",
+      "mentions": 3,
+      "community": 1,
+      "chunks": [
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "key": "roscosmos",
+      "display": "Roscosmos",
+      "type": "Organization",
+      "description": "Russia's state space corporation, successor to the Soviet space program.",
+      "mentions": 9,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "key": "soviet space program",
+      "display": "Soviet space program",
+      "type": "Organization",
+      "description": "Space program that launched the first satellite and the first human into space.",
+      "mentions": 4,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "key": "yuri gagarin",
+      "display": "Yuri Gagarin",
+      "type": "Person",
+      "description": "Soviet cosmonaut, the first human in space in 1961.",
+      "mentions": 2,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "key": "spacex",
+      "display": "SpaceX",
+      "type": "Organization",
+      "description": "Private American aerospace company founded by Elon Musk in 2002.",
+      "mentions": 11,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "elon musk",
+      "display": "Elon Musk",
+      "type": "Person",
+      "description": "Entrepreneur who founded SpaceX.",
+      "mentions": 2,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "key": "falcon 9",
+      "display": "Falcon 9",
+      "type": "Technology",
+      "description": "Reusable rocket built by SpaceX.",
+      "mentions": 6,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "crew dragon",
+      "display": "Crew Dragon",
+      "type": "Spacecraft",
+      "description": "SpaceX spacecraft that carries astronauts to the ISS.",
+      "mentions": 7,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "commercial crew program",
+      "display": "Commercial Crew Program",
+      "type": "Program",
+      "description": "NASA program contracting private companies to carry astronauts.",
+      "mentions": 3,
+      "community": 2,
+      "chunks": [
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "soyuz",
+      "display": "Soyuz",
+      "type": "Spacecraft",
+      "description": "Russian spacecraft that carried crews to the ISS.",
+      "mentions": 7,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::1",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "jaxa",
+      "display": "JAXA",
+      "type": "Organization",
+      "description": "The Japanese space agency, an ISS partner.",
+      "mentions": 4,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "key": "canadian space agency",
+      "display": "Canadian Space Agency",
+      "type": "Organization",
+      "description": "Canada's space agency, an ISS partner.",
+      "mentions": 4,
+      "community": 0,
+      "chunks": [
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "key": "apollo program",
+      "display": "Apollo program",
+      "type": "Program",
+      "description": "NASA program that landed humans on the Moon.",
+      "mentions": 4,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "key": "apollo 11",
+      "display": "Apollo 11",
+      "type": "Mission",
+      "description": "The 1969 mission that first landed humans on the Moon.",
+      "mentions": 2,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "key": "moon",
+      "display": "Moon",
+      "type": "Place",
+      "description": "Earth's natural satellite, target of the Apollo and Artemis programs.",
+      "mentions": 7,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "neil armstrong",
+      "display": "Neil Armstrong",
+      "type": "Person",
+      "description": "First person to walk on the Moon.",
+      "mentions": 2,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "key": "buzz aldrin",
+      "display": "Buzz Aldrin",
+      "type": "Person",
+      "description": "Second person to walk on the Moon, on Apollo 11.",
+      "mentions": 2,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "key": "saturn v",
+      "display": "Saturn V",
+      "type": "Technology",
+      "description": "The rocket that launched the Apollo missions.",
+      "mentions": 3,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "key": "wernher von braun",
+      "display": "Wernher von Braun",
+      "type": "Person",
+      "description": "Engineer who directed the design of the Saturn V rocket.",
+      "mentions": 2,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "key": "space shuttle",
+      "display": "Space Shuttle",
+      "type": "Spacecraft",
+      "description": "NASA's reusable spacecraft, flown 1981-2011.",
+      "mentions": 8,
+      "community": 0,
+      "chunks": [
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::1",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "artemis program",
+      "display": "Artemis program",
+      "type": "Program",
+      "description": "NASA program to return humans to the Moon and on to Mars.",
+      "mentions": 5,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "key": "space launch system",
+      "display": "Space Launch System",
+      "type": "Technology",
+      "description": "The rocket used by the Artemis program.",
+      "mentions": 3,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::2",
+        "02_human_spaceflight::3"
+      ]
+    },
+    {
+      "key": "orion",
+      "display": "Orion",
+      "type": "Spacecraft",
+      "description": "The crew spacecraft of the Artemis program.",
+      "mentions": 3,
+      "community": 3,
+      "chunks": [
+        "02_human_spaceflight::2",
+        "02_human_spaceflight::3"
+      ]
+    },
+    {
+      "key": "sojourner",
+      "display": "Sojourner",
+      "type": "Spacecraft",
+      "description": "The first Mars rover, part of Mars Pathfinder (1997).",
+      "mentions": 2,
+      "community": 4,
+      "chunks": [
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "key": "spirit",
+      "display": "Spirit",
+      "type": "Spacecraft",
+      "description": "NASA Mars rover that searched for past water.",
+      "mentions": 2,
+      "community": 4,
+      "chunks": [
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "key": "opportunity",
+      "display": "Opportunity",
+      "type": "Spacecraft",
+      "description": "NASA Mars rover that operated for nearly fifteen years.",
+      "mentions": 2,
+      "community": 4,
+      "chunks": [
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "key": "curiosity",
+      "display": "Curiosity",
+      "type": "Spacecraft",
+      "description": "Car-sized NASA rover that landed in Gale Crater in 2012.",
+      "mentions": 6,
+      "community": 4,
+      "chunks": [
+        "03_mars_exploration::0",
+        "03_mars_exploration::1",
+        "03_mars_exploration::3"
+      ]
+    },
+    {
+      "key": "perseverance",
+      "display": "Perseverance",
+      "type": "Spacecraft",
+      "description": "NASA rover that landed in Jezero Crater in 2021.",
+      "mentions": 13,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::1",
+        "03_mars_exploration::2",
+        "03_mars_exploration::3",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "ingenuity",
+      "display": "Ingenuity",
+      "type": "Spacecraft",
+      "description": "Helicopter that achieved the first powered flight on another planet.",
+      "mentions": 4,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::1",
+        "03_mars_exploration::2"
+      ]
+    },
+    {
+      "key": "autonav",
+      "display": "AutoNav",
+      "type": "Technology",
+      "description": "Autonomous navigation software that lets Mars rovers drive themselves.",
+      "mentions": 10,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "artificial intelligence",
+      "display": "artificial intelligence",
+      "type": "Concept",
+      "description": "The field of building machines that reason like humans.",
+      "mentions": 7,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::2",
+        "03_mars_exploration::3",
+        "07_ai_history::0",
+        "08_ai_in_science::0",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "machine learning",
+      "display": "machine learning",
+      "type": "Concept",
+      "description": "Algorithms that learn patterns from data.",
+      "mentions": 16,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::2",
+        "04_dna_and_genome::2",
+        "08_ai_in_science::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "computer vision",
+      "display": "computer vision",
+      "type": "Concept",
+      "description": "AI that interprets images, used by rover navigation.",
+      "mentions": 5,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "biosignatures",
+      "display": "biosignatures",
+      "type": "Concept",
+      "description": "Chemical traces of life that Mars instruments search for.",
+      "mentions": 3,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::3"
+      ]
+    },
+    {
+      "key": "dna",
+      "display": "DNA",
+      "type": "Molecule",
+      "description": "The molecule that stores genetic information.",
+      "mentions": 28,
+      "community": 5,
+      "chunks": [
+        "03_mars_exploration::3",
+        "04_dna_and_genome::0",
+        "04_dna_and_genome::1",
+        "04_dna_and_genome::2",
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1",
+        "05_crispr_gene_editing::3",
+        "06_mrna_vaccines::0",
+        "06_mrna_vaccines::1",
+        "06_mrna_vaccines::2",
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "key": "proteins",
+      "display": "proteins",
+      "type": "Molecule",
+      "description": "Molecules built from genetic instructions that do the work of cells.",
+      "mentions": 18,
+      "community": 15,
+      "chunks": [
+        "03_mars_exploration::3",
+        "04_dna_and_genome::0",
+        "06_mrna_vaccines::0",
+        "06_mrna_vaccines::2",
+        "08_ai_in_science::0",
+        "08_ai_in_science::1",
+        "08_ai_in_science::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "james watson",
+      "display": "James Watson",
+      "type": "Person",
+      "description": "Co-described the double helix structure of DNA in 1953.",
+      "mentions": 4,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "key": "francis crick",
+      "display": "Francis Crick",
+      "type": "Person",
+      "description": "Co-described the double helix structure of DNA in 1953.",
+      "mentions": 2,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "key": "double helix",
+      "display": "double helix",
+      "type": "Concept",
+      "description": "The twisted-ladder structure of DNA.",
+      "mentions": 6,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0",
+        "05_crispr_gene_editing::3"
+      ]
+    },
+    {
+      "key": "rosalind franklin",
+      "display": "Rosalind Franklin",
+      "type": "Person",
+      "description": "Produced the X-ray image Photo 51 that revealed DNA's structure.",
+      "mentions": 2,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "key": "maurice wilkins",
+      "display": "Maurice Wilkins",
+      "type": "Person",
+      "description": "Shared the 1962 Nobel Prize for DNA structure.",
+      "mentions": 2,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "key": "photo 51",
+      "display": "Photo 51",
+      "type": "Concept",
+      "description": "The X-ray diffraction image of DNA taken by Rosalind Franklin.",
+      "mentions": 3,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "key": "messenger rna",
+      "display": "messenger RNA",
+      "type": "Molecule",
+      "description": "Molecule that carries genetic instructions to build proteins.",
+      "mentions": 11,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0",
+        "04_dna_and_genome::1",
+        "04_dna_and_genome::2",
+        "05_crispr_gene_editing::3",
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "key": "genes",
+      "display": "genes",
+      "type": "Concept",
+      "description": "Stretches of DNA that encode proteins.",
+      "mentions": 12,
+      "community": 15,
+      "chunks": [
+        "04_dna_and_genome::0",
+        "04_dna_and_genome::1",
+        "04_dna_and_genome::2",
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1",
+        "05_crispr_gene_editing::2",
+        "05_crispr_gene_editing::3",
+        "08_ai_in_science::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "nobel prize in physiology or medicine",
+      "display": "Nobel Prize in Physiology or Medicine",
+      "type": "Award",
+      "description": "Awarded for DNA (1962) and mRNA vaccines (2023).",
+      "mentions": 8,
+      "community": 6,
+      "chunks": [
+        "04_dna_and_genome::0",
+        "06_mrna_vaccines::0",
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "human genome project",
+      "display": "Human Genome Project",
+      "type": "Program",
+      "description": "International effort to sequence all human DNA (1990-2003).",
+      "mentions": 5,
+      "community": 5,
+      "chunks": [
+        "04_dna_and_genome::1",
+        "04_dna_and_genome::2"
+      ]
+    },
+    {
+      "key": "francis collins",
+      "display": "Francis Collins",
+      "type": "Person",
+      "description": "Geneticist who led the public Human Genome Project.",
+      "mentions": 2,
+      "community": 5,
+      "chunks": [
+        "04_dna_and_genome::1"
+      ]
+    },
+    {
+      "key": "craig venter",
+      "display": "Craig Venter",
+      "type": "Person",
+      "description": "Led the private Celera Genomics genome effort.",
+      "mentions": 2,
+      "community": 7,
+      "chunks": [
+        "04_dna_and_genome::1"
+      ]
+    },
+    {
+      "key": "celera genomics",
+      "display": "Celera Genomics",
+      "type": "Organization",
+      "description": "Private company that raced to sequence the human genome.",
+      "mentions": 2,
+      "community": 7,
+      "chunks": [
+        "04_dna_and_genome::1"
+      ]
+    },
+    {
+      "key": "bioinformatics",
+      "display": "bioinformatics",
+      "type": "Concept",
+      "description": "Field combining biology with computer science to analyse genetic data.",
+      "mentions": 8,
+      "community": 5,
+      "chunks": [
+        "04_dna_and_genome::2",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "key": "crispr",
+      "display": "CRISPR",
+      "type": "Technology",
+      "description": "A precise gene-editing technology derived from a bacterial defence system.",
+      "mentions": 15,
+      "community": 8,
+      "chunks": [
+        "04_dna_and_genome::2",
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1",
+        "05_crispr_gene_editing::2",
+        "05_crispr_gene_editing::3",
+        "06_mrna_vaccines::2"
+      ]
+    },
+    {
+      "key": "cas9",
+      "display": "Cas9",
+      "type": "Molecule",
+      "description": "The enzyme that cuts DNA in CRISPR-Cas9.",
+      "mentions": 5,
+      "community": 5,
+      "chunks": [
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "key": "jennifer doudna",
+      "display": "Jennifer Doudna",
+      "type": "Person",
+      "description": "Co-developed CRISPR-Cas9 gene editing; based at UC Berkeley.",
+      "mentions": 3,
+      "community": 8,
+      "chunks": [
+        "05_crispr_gene_editing::0"
+      ]
+    },
+    {
+      "key": "emmanuelle charpentier",
+      "display": "Emmanuelle Charpentier",
+      "type": "Person",
+      "description": "Co-developed CRISPR-Cas9 gene editing.",
+      "mentions": 3,
+      "community": 8,
+      "chunks": [
+        "05_crispr_gene_editing::0"
+      ]
+    },
+    {
+      "key": "nobel prize in chemistry",
+      "display": "Nobel Prize in Chemistry",
+      "type": "Award",
+      "description": "Awarded for CRISPR (2020) and protein structure (2024).",
+      "mentions": 8,
+      "community": 8,
+      "chunks": [
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "feng zhang",
+      "display": "Feng Zhang",
+      "type": "Person",
+      "description": "Showed CRISPR-Cas9 works in mammalian cells; at the Broad Institute.",
+      "mentions": 3,
+      "community": 8,
+      "chunks": [
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "key": "broad institute",
+      "display": "Broad Institute",
+      "type": "Organization",
+      "description": "Research institute of MIT and Harvard.",
+      "mentions": 2,
+      "community": 8,
+      "chunks": [
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "key": "guide rna",
+      "display": "guide RNA",
+      "type": "Molecule",
+      "description": "RNA that directs Cas9 to a target DNA sequence.",
+      "mentions": 3,
+      "community": 5,
+      "chunks": [
+        "05_crispr_gene_editing::1",
+        "05_crispr_gene_editing::2"
+      ]
+    },
+    {
+      "key": "sickle cell anemia",
+      "display": "sickle cell anemia",
+      "type": "Concept",
+      "description": "Genetic disease targeted by CRISPR therapies.",
+      "mentions": 2,
+      "community": 8,
+      "chunks": [
+        "05_crispr_gene_editing::2"
+      ]
+    },
+    {
+      "key": "katalin kariko",
+      "display": "Katalin Kariko",
+      "type": "Person",
+      "description": "Pioneered modified mRNA; senior executive at BioNTech.",
+      "mentions": 7,
+      "community": 6,
+      "chunks": [
+        "06_mrna_vaccines::0",
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "drew weissman",
+      "display": "Drew Weissman",
+      "type": "Person",
+      "description": "Co-developed the mRNA modification behind mRNA vaccines.",
+      "mentions": 3,
+      "community": 6,
+      "chunks": [
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "key": "university of pennsylvania",
+      "display": "University of Pennsylvania",
+      "type": "Organization",
+      "description": "Where Kariko and Weissman did their mRNA research.",
+      "mentions": 2,
+      "community": 6,
+      "chunks": [
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "key": "mrna vaccine",
+      "display": "mRNA vaccine",
+      "type": "Technology",
+      "description": "Vaccine that uses messenger RNA to trigger immunity.",
+      "mentions": 8,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::0",
+        "06_mrna_vaccines::1",
+        "06_mrna_vaccines::2"
+      ]
+    },
+    {
+      "key": "biontech",
+      "display": "BioNTech",
+      "type": "Organization",
+      "description": "Company that partnered with Pfizer on an mRNA COVID-19 vaccine.",
+      "mentions": 3,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "pfizer",
+      "display": "Pfizer",
+      "type": "Organization",
+      "description": "Pharmaceutical company that produced an mRNA vaccine with BioNTech.",
+      "mentions": 3,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "moderna",
+      "display": "Moderna",
+      "type": "Organization",
+      "description": "Company that developed an mRNA COVID-19 vaccine.",
+      "mentions": 2,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "covid-19",
+      "display": "COVID-19",
+      "type": "Concept",
+      "description": "The disease targeted by the first mRNA vaccines.",
+      "mentions": 2,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "spike protein",
+      "display": "spike protein",
+      "type": "Molecule",
+      "description": "The viral protein encoded by the mRNA vaccines.",
+      "mentions": 2,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "lipid nanoparticles",
+      "display": "lipid nanoparticles",
+      "type": "Technology",
+      "description": "Fat bubbles that deliver mRNA into cells.",
+      "mentions": 2,
+      "community": 9,
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "key": "alan turing",
+      "display": "Alan Turing",
+      "type": "Person",
+      "description": "Proposed the Turing Test in 1950.",
+      "mentions": 2,
+      "community": 10,
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "key": "turing test",
+      "display": "Turing Test",
+      "type": "Concept",
+      "description": "A test of whether a machine can think.",
+      "mentions": 2,
+      "community": 10,
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "key": "dartmouth workshop",
+      "display": "Dartmouth workshop",
+      "type": "Concept",
+      "description": "1956 event that founded the field of artificial intelligence.",
+      "mentions": 1,
+      "community": 11,
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "key": "neural network",
+      "display": "neural network",
+      "type": "Concept",
+      "description": "A model of connected units loosely inspired by the brain.",
+      "mentions": 10,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::0",
+        "07_ai_history::1",
+        "07_ai_history::3",
+        "08_ai_in_science::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "perceptron",
+      "display": "perceptron",
+      "type": "Concept",
+      "description": "An early neural network built by Frank Rosenblatt.",
+      "mentions": 3,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "key": "frank rosenblatt",
+      "display": "Frank Rosenblatt",
+      "type": "Person",
+      "description": "Built the perceptron in 1958.",
+      "mentions": 2,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "key": "backpropagation",
+      "display": "backpropagation",
+      "type": "Concept",
+      "description": "The algorithm used to train multi-layer neural networks.",
+      "mentions": 4,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::0",
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "key": "deep learning",
+      "display": "deep learning",
+      "type": "Concept",
+      "description": "Machine learning with deep neural networks.",
+      "mentions": 11,
+      "community": 5,
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2",
+        "07_ai_history::3",
+        "08_ai_in_science::1",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "alexnet",
+      "display": "AlexNet",
+      "type": "Model",
+      "description": "Deep network that won ImageNet in 2012.",
+      "mentions": 7,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "key": "geoffrey hinton",
+      "display": "Geoffrey Hinton",
+      "type": "Person",
+      "description": "A godfather of deep learning; co-built AlexNet.",
+      "mentions": 5,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "ilya sutskever",
+      "display": "Ilya Sutskever",
+      "type": "Person",
+      "description": "Co-built AlexNet.",
+      "mentions": 2,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "key": "alex krizhevsky",
+      "display": "Alex Krizhevsky",
+      "type": "Person",
+      "description": "Co-built AlexNet.",
+      "mentions": 2,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "key": "imagenet",
+      "display": "ImageNet",
+      "type": "Concept",
+      "description": "Image-recognition competition won by AlexNet.",
+      "mentions": 2,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "key": "yann lecun",
+      "display": "Yann LeCun",
+      "type": "Person",
+      "description": "A godfather of deep learning.",
+      "mentions": 4,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "yoshua bengio",
+      "display": "Yoshua Bengio",
+      "type": "Person",
+      "description": "A godfather of deep learning.",
+      "mentions": 4,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "turing award",
+      "display": "Turing Award",
+      "type": "Award",
+      "description": "Computing's top prize, shared by Hinton, LeCun and Bengio in 2018.",
+      "mentions": 8,
+      "community": 12,
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "transformer",
+      "display": "transformer",
+      "type": "Model",
+      "description": "Architecture introduced in 'Attention Is All You Need'.",
+      "mentions": 8,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "attention",
+      "display": "attention",
+      "type": "Concept",
+      "description": "Mechanism at the heart of the transformer.",
+      "mentions": 5,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "attention is all you need",
+      "display": "Attention Is All You Need",
+      "type": "Concept",
+      "description": "The 2017 Google paper that introduced the transformer.",
+      "mentions": 3,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "google",
+      "display": "Google",
+      "type": "Organization",
+      "description": "Company that introduced the transformer and acquired DeepMind.",
+      "mentions": 5,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "large language models",
+      "display": "large language models",
+      "type": "Model",
+      "description": "Models built on transformers, trained on huge text corpora.",
+      "mentions": 8,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "bert",
+      "display": "BERT",
+      "type": "Model",
+      "description": "Language model built by Google.",
+      "mentions": 2,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "openai",
+      "display": "OpenAI",
+      "type": "Organization",
+      "description": "Lab that built the GPT series of models.",
+      "mentions": 2,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "key": "gpt",
+      "display": "GPT",
+      "type": "Model",
+      "description": "Large language models built by OpenAI.",
+      "mentions": 5,
+      "community": 13,
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "deepmind",
+      "display": "DeepMind",
+      "type": "Organization",
+      "description": "AI lab founded in 2010 and acquired by Google in 2014.",
+      "mentions": 21,
+      "community": 14,
+      "chunks": [
+        "07_ai_history::3",
+        "08_ai_in_science::0",
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "key": "demis hassabis",
+      "display": "Demis Hassabis",
+      "type": "Person",
+      "description": "Co-founder and CEO of DeepMind.",
+      "mentions": 10,
+      "community": 8,
+      "chunks": [
+        "07_ai_history::3",
+        "08_ai_in_science::0",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "shane legg",
+      "display": "Shane Legg",
+      "type": "Person",
+      "description": "Co-founder of DeepMind.",
+      "mentions": 2,
+      "community": 14,
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "mustafa suleyman",
+      "display": "Mustafa Suleyman",
+      "type": "Person",
+      "description": "Co-founder of DeepMind.",
+      "mentions": 2,
+      "community": 14,
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "alphago",
+      "display": "AlphaGo",
+      "type": "Model",
+      "description": "DeepMind program that beat the Go champion Lee Sedol.",
+      "mentions": 6,
+      "community": 14,
+      "chunks": [
+        "07_ai_history::3",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "lee sedol",
+      "display": "Lee Sedol",
+      "type": "Person",
+      "description": "Go world champion defeated by AlphaGo in 2016.",
+      "mentions": 2,
+      "community": 14,
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "reinforcement learning",
+      "display": "reinforcement learning",
+      "type": "Concept",
+      "description": "Learning by reward, used by AlphaGo.",
+      "mentions": 2,
+      "community": 14,
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "key": "alphafold",
+      "display": "AlphaFold",
+      "type": "Model",
+      "description": "DeepMind AI that predicts protein structures from sequence.",
+      "mentions": 15,
+      "community": 15,
+      "chunks": [
+        "08_ai_in_science::0",
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "key": "alphafold2",
+      "display": "AlphaFold2",
+      "type": "Model",
+      "description": "The version of AlphaFold that won CASP14 in 2020.",
+      "mentions": 3,
+      "community": 15,
+      "chunks": [
+        "08_ai_in_science::0"
+      ]
+    },
+    {
+      "key": "casp14",
+      "display": "CASP14",
+      "type": "Concept",
+      "description": "The 2020 protein-structure-prediction competition AlphaFold2 won.",
+      "mentions": 2,
+      "community": 15,
+      "chunks": [
+        "08_ai_in_science::0"
+      ]
+    },
+    {
+      "key": "john jumper",
+      "display": "John Jumper",
+      "type": "Person",
+      "description": "Led the AlphaFold team at DeepMind.",
+      "mentions": 5,
+      "community": 15,
+      "chunks": [
+        "08_ai_in_science::0",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "alphafold3",
+      "display": "AlphaFold3",
+      "type": "Model",
+      "description": "2024 model predicting how proteins interact with DNA and RNA.",
+      "mentions": 6,
+      "community": 5,
+      "chunks": [
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "key": "david baker",
+      "display": "David Baker",
+      "type": "Person",
+      "description": "Biochemist who shared the 2024 Nobel Prize in Chemistry.",
+      "mentions": 2,
+      "community": 8,
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "alphafold protein structure database",
+      "display": "AlphaFold Protein Structure Database",
+      "type": "Concept",
+      "description": "Open database of AlphaFold's predicted protein structures.",
+      "mentions": 2,
+      "community": 14,
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "key": "kepler space telescope",
+      "display": "Kepler space telescope",
+      "type": "Mission",
+      "description": "NASA telescope used to find exoplanets.",
+      "mentions": 3,
+      "community": 12,
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "kepler-90i",
+      "display": "Kepler-90i",
+      "type": "Place",
+      "description": "Exoplanet discovered with a neural network in 2017.",
+      "mentions": 3,
+      "community": 12,
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "key": "exoplanet",
+      "display": "exoplanet",
+      "type": "Concept",
+      "description": "A planet orbiting another star.",
+      "mentions": 3,
+      "community": 12,
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "nasa",
+      "target": "international space station",
+      "relation": "operates",
+      "description": "NASA is a principal ISS partner.",
+      "chunks": [
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "spacex",
+      "relation": "contracts",
+      "description": "Under the Commercial Crew Program.",
+      "chunks": [
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "apollo program",
+      "relation": "ran",
+      "description": "Apollo was a NASA program.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "space shuttle",
+      "relation": "developed",
+      "description": "The reusable Shuttle flew 1981-2011.",
+      "chunks": [
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::1",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "artemis program",
+      "relation": "ran",
+      "description": "Artemis is NASA's return-to-Moon program.",
+      "chunks": [
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "nasa",
+      "target": "kepler space telescope",
+      "relation": "operates",
+      "description": "Kepler is a NASA telescope.",
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "jet propulsion laboratory",
+      "target": "nasa",
+      "relation": "is part of",
+      "description": "JPL is a NASA centre.",
+      "chunks": [
+        "01_space_agencies::0",
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "source": "esa",
+      "target": "nasa",
+      "relation": "collaborates with",
+      "description": "ESA partners with NASA on missions.",
+      "chunks": [
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "esa",
+      "target": "international space station",
+      "relation": "operates",
+      "description": "ESA is an ISS partner.",
+      "chunks": [
+        "01_space_agencies::1",
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "roscosmos",
+      "target": "soyuz",
+      "relation": "operates",
+      "description": "Roscosmos runs the Soyuz spacecraft.",
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "roscosmos",
+      "target": "soviet space program",
+      "relation": "succeeded",
+      "description": "Roscosmos is the successor program.",
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "source": "roscosmos",
+      "target": "international space station",
+      "relation": "operates",
+      "description": "Roscosmos is an ISS partner.",
+      "chunks": [
+        "01_space_agencies::2",
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "soviet space program",
+      "target": "sputnik",
+      "relation": "launched",
+      "description": "First artificial satellite.",
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "source": "soviet space program",
+      "target": "yuri gagarin",
+      "relation": "launched",
+      "description": "First human in space.",
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "elon musk",
+      "relation": "was founded by",
+      "description": "Musk founded SpaceX in 2002.",
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "falcon 9",
+      "relation": "developed",
+      "description": "SpaceX's reusable rocket.",
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "spacex",
+      "target": "crew dragon",
+      "relation": "developed",
+      "description": "SpaceX's crew spacecraft.",
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "crew dragon",
+      "target": "falcon 9",
+      "relation": "launches on",
+      "description": "Crew Dragon rides the Falcon 9.",
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "crew dragon",
+      "target": "international space station",
+      "relation": "carries astronauts to",
+      "description": "Crew Dragon ferries crew to the ISS.",
+      "chunks": [
+        "01_space_agencies::2"
+      ]
+    },
+    {
+      "source": "soyuz",
+      "target": "international space station",
+      "relation": "carried astronauts to",
+      "description": "Soyuz served the ISS for years.",
+      "chunks": [
+        "01_space_agencies::2",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "jaxa",
+      "target": "international space station",
+      "relation": "operates",
+      "description": "JAXA is an ISS partner.",
+      "chunks": [
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "canadian space agency",
+      "target": "international space station",
+      "relation": "operates",
+      "description": "Canada is an ISS partner.",
+      "chunks": [
+        "01_space_agencies::3",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "apollo program",
+      "target": "moon",
+      "relation": "landed humans on",
+      "description": "Apollo achieved crewed lunar landings.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "apollo program",
+      "target": "saturn v",
+      "relation": "used",
+      "description": "Saturn V launched the Apollo missions.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "apollo 11",
+      "target": "moon",
+      "relation": "landed on",
+      "description": "Apollo 11 made the first landing in 1969.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "neil armstrong",
+      "target": "moon",
+      "relation": "first walked on",
+      "description": "Armstrong stepped onto the Moon first.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "buzz aldrin",
+      "target": "moon",
+      "relation": "walked on",
+      "description": "Aldrin joined Armstrong on the surface.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "wernher von braun",
+      "target": "saturn v",
+      "relation": "designed",
+      "description": "Von Braun directed the Saturn V design.",
+      "chunks": [
+        "02_human_spaceflight::0"
+      ]
+    },
+    {
+      "source": "space shuttle",
+      "target": "international space station",
+      "relation": "helped build",
+      "description": "The Shuttle assembled the ISS.",
+      "chunks": [
+        "02_human_spaceflight::0",
+        "02_human_spaceflight::1"
+      ]
+    },
+    {
+      "source": "artemis program",
+      "target": "moon",
+      "relation": "aims to return humans to",
+      "description": "Artemis targets the lunar south pole.",
+      "chunks": [
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "artemis program",
+      "target": "space launch system",
+      "relation": "uses",
+      "description": "SLS is the Artemis rocket.",
+      "chunks": [
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "artemis program",
+      "target": "orion",
+      "relation": "uses",
+      "description": "Orion carries the Artemis crew.",
+      "chunks": [
+        "02_human_spaceflight::2"
+      ]
+    },
+    {
+      "source": "sojourner",
+      "target": "mars",
+      "relation": "explored",
+      "description": "The first rover on Mars, 1997.",
+      "chunks": [
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "source": "spirit",
+      "target": "mars",
+      "relation": "explored",
+      "description": "Searched for evidence of past water.",
+      "chunks": [
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "source": "opportunity",
+      "target": "mars",
+      "relation": "explored",
+      "description": "Operated nearly fifteen years.",
+      "chunks": [
+        "03_mars_exploration::0"
+      ]
+    },
+    {
+      "source": "curiosity",
+      "target": "mars",
+      "relation": "explored",
+      "description": "Landed in Gale Crater in 2012.",
+      "chunks": [
+        "03_mars_exploration::0",
+        "03_mars_exploration::1",
+        "03_mars_exploration::3"
+      ]
+    },
+    {
+      "source": "perseverance",
+      "target": "mars",
+      "relation": "explored",
+      "description": "Landed in Jezero Crater in 2021.",
+      "chunks": [
+        "03_mars_exploration::1",
+        "03_mars_exploration::2",
+        "03_mars_exploration::3",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "perseverance",
+      "target": "ingenuity",
+      "relation": "carried",
+      "description": "Perseverance delivered the Ingenuity helicopter.",
+      "chunks": [
+        "03_mars_exploration::1",
+        "03_mars_exploration::2"
+      ]
+    },
+    {
+      "source": "perseverance",
+      "target": "autonav",
+      "relation": "uses",
+      "description": "Perseverance drives itself with AutoNav.",
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "perseverance",
+      "target": "biosignatures",
+      "relation": "searches for",
+      "description": "Looking for chemical traces of life.",
+      "chunks": [
+        "03_mars_exploration::3"
+      ]
+    },
+    {
+      "source": "autonav",
+      "target": "computer vision",
+      "relation": "uses",
+      "description": "AutoNav detects hazards with vision.",
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "autonav",
+      "target": "machine learning",
+      "relation": "uses",
+      "description": "Autonomous driving applies machine learning.",
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "machine learning",
+      "target": "autonav",
+      "relation": "powers",
+      "description": "ML underlies rover autonomy.",
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "machine learning",
+      "target": "artificial intelligence",
+      "relation": "is a branch of",
+      "description": "ML is a branch of AI.",
+      "chunks": [
+        "03_mars_exploration::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "machine learning",
+      "target": "bioinformatics",
+      "relation": "advances",
+      "description": "ML drives modern genomics.",
+      "chunks": [
+        "04_dna_and_genome::2",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "computer vision",
+      "target": "deep learning",
+      "relation": "is powered by",
+      "description": "Modern computer vision uses deep learning.",
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "biosignatures",
+      "target": "dna",
+      "relation": "relate to",
+      "description": "Signs of life connect to DNA and proteins.",
+      "chunks": [
+        "03_mars_exploration::3"
+      ]
+    },
+    {
+      "source": "james watson",
+      "target": "double helix",
+      "relation": "described",
+      "description": "Watson co-described DNA's structure.",
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "source": "james watson",
+      "target": "photo 51",
+      "relation": "relied on",
+      "description": "Photo 51 was key evidence for the helix.",
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "source": "james watson",
+      "target": "nobel prize in physiology or medicine",
+      "relation": "won",
+      "description": "Watson shared the 1962 prize.",
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "source": "francis crick",
+      "target": "double helix",
+      "relation": "described",
+      "description": "Crick co-described DNA's structure.",
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "source": "double helix",
+      "target": "dna",
+      "relation": "is the structure of",
+      "description": "The double helix is DNA's shape.",
+      "chunks": [
+        "04_dna_and_genome::0",
+        "05_crispr_gene_editing::3"
+      ]
+    },
+    {
+      "source": "rosalind franklin",
+      "target": "photo 51",
+      "relation": "produced",
+      "description": "Franklin's X-ray image of DNA.",
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "source": "maurice wilkins",
+      "target": "nobel prize in physiology or medicine",
+      "relation": "shared",
+      "description": "Wilkins shared the 1962 prize.",
+      "chunks": [
+        "04_dna_and_genome::0"
+      ]
+    },
+    {
+      "source": "messenger rna",
+      "target": "proteins",
+      "relation": "carries instructions for",
+      "description": "mRNA directs protein building.",
+      "chunks": [
+        "04_dna_and_genome::0",
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "source": "messenger rna",
+      "target": "proteins",
+      "relation": "builds",
+      "description": "mRNA instructs cells to build proteins.",
+      "chunks": [
+        "04_dna_and_genome::0",
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "source": "genes",
+      "target": "proteins",
+      "relation": "encode",
+      "description": "Genes carry instructions for proteins.",
+      "chunks": [
+        "04_dna_and_genome::0",
+        "08_ai_in_science::2",
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "human genome project",
+      "target": "dna",
+      "relation": "sequenced",
+      "description": "It read the entire human genome.",
+      "chunks": [
+        "04_dna_and_genome::1",
+        "04_dna_and_genome::2"
+      ]
+    },
+    {
+      "source": "francis collins",
+      "target": "human genome project",
+      "relation": "led",
+      "description": "Collins led the public effort.",
+      "chunks": [
+        "04_dna_and_genome::1"
+      ]
+    },
+    {
+      "source": "craig venter",
+      "target": "celera genomics",
+      "relation": "led",
+      "description": "Venter led the private genome race.",
+      "chunks": [
+        "04_dna_and_genome::1"
+      ]
+    },
+    {
+      "source": "bioinformatics",
+      "target": "dna",
+      "relation": "analyses",
+      "description": "Bioinformatics studies genetic data.",
+      "chunks": [
+        "04_dna_and_genome::2",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "bioinformatics",
+      "target": "machine learning",
+      "relation": "uses",
+      "description": "ML finds patterns in genomes.",
+      "chunks": [
+        "04_dna_and_genome::2",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "crispr",
+      "target": "dna",
+      "relation": "edits",
+      "description": "CRISPR rewrites DNA sequences.",
+      "chunks": [
+        "04_dna_and_genome::2",
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1",
+        "05_crispr_gene_editing::3",
+        "06_mrna_vaccines::2"
+      ]
+    },
+    {
+      "source": "crispr",
+      "target": "sickle cell anemia",
+      "relation": "treats",
+      "description": "CRISPR therapies target this disease.",
+      "chunks": [
+        "05_crispr_gene_editing::2"
+      ]
+    },
+    {
+      "source": "cas9",
+      "target": "dna",
+      "relation": "cuts",
+      "description": "The Cas9 enzyme cuts DNA.",
+      "chunks": [
+        "05_crispr_gene_editing::0",
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "source": "jennifer doudna",
+      "target": "crispr",
+      "relation": "developed",
+      "description": "Doudna co-invented CRISPR-Cas9 editing.",
+      "chunks": [
+        "05_crispr_gene_editing::0"
+      ]
+    },
+    {
+      "source": "jennifer doudna",
+      "target": "nobel prize in chemistry",
+      "relation": "won",
+      "description": "Doudna won the 2020 chemistry prize.",
+      "chunks": [
+        "05_crispr_gene_editing::0"
+      ]
+    },
+    {
+      "source": "emmanuelle charpentier",
+      "target": "crispr",
+      "relation": "developed",
+      "description": "Charpentier co-invented CRISPR-Cas9.",
+      "chunks": [
+        "05_crispr_gene_editing::0"
+      ]
+    },
+    {
+      "source": "emmanuelle charpentier",
+      "target": "nobel prize in chemistry",
+      "relation": "won",
+      "description": "Charpentier won the 2020 prize.",
+      "chunks": [
+        "05_crispr_gene_editing::0"
+      ]
+    },
+    {
+      "source": "feng zhang",
+      "target": "broad institute",
+      "relation": "works at",
+      "description": "Zhang's institution.",
+      "chunks": [
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "source": "feng zhang",
+      "target": "crispr",
+      "relation": "demonstrated",
+      "description": "Showed CRISPR works in mammalian cells.",
+      "chunks": [
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "source": "guide rna",
+      "target": "cas9",
+      "relation": "directs",
+      "description": "Guide RNA targets Cas9 to a sequence.",
+      "chunks": [
+        "05_crispr_gene_editing::1"
+      ]
+    },
+    {
+      "source": "katalin kariko",
+      "target": "messenger rna",
+      "relation": "developed",
+      "description": "Kariko pioneered modified mRNA.",
+      "chunks": [
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "source": "katalin kariko",
+      "target": "university of pennsylvania",
+      "relation": "works at",
+      "description": "Where the mRNA work was done.",
+      "chunks": [
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "source": "katalin kariko",
+      "target": "nobel prize in physiology or medicine",
+      "relation": "won",
+      "description": "Kariko won the 2023 prize.",
+      "chunks": [
+        "06_mrna_vaccines::0",
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "katalin kariko",
+      "target": "biontech",
+      "relation": "worked at",
+      "description": "Kariko was a BioNTech executive.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "drew weissman",
+      "target": "messenger rna",
+      "relation": "developed",
+      "description": "Weissman co-developed the mRNA fix.",
+      "chunks": [
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "source": "drew weissman",
+      "target": "nobel prize in physiology or medicine",
+      "relation": "won",
+      "description": "Weissman won the 2023 prize.",
+      "chunks": [
+        "06_mrna_vaccines::0"
+      ]
+    },
+    {
+      "source": "mrna vaccine",
+      "target": "covid-19",
+      "relation": "targets",
+      "description": "The first mRNA vaccines fought COVID-19.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "mrna vaccine",
+      "target": "spike protein",
+      "relation": "encodes",
+      "description": "The vaccine codes for the spike protein.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "mrna vaccine",
+      "target": "lipid nanoparticles",
+      "relation": "uses",
+      "description": "Lipid nanoparticles deliver the mRNA.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "biontech",
+      "target": "pfizer",
+      "relation": "partnered with",
+      "description": "They produced an mRNA vaccine together.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "pfizer",
+      "target": "mrna vaccine",
+      "relation": "produced",
+      "description": "The Pfizer-BioNTech COVID-19 vaccine.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "moderna",
+      "target": "mrna vaccine",
+      "relation": "developed",
+      "description": "Moderna's competing mRNA vaccine.",
+      "chunks": [
+        "06_mrna_vaccines::1"
+      ]
+    },
+    {
+      "source": "alan turing",
+      "target": "turing test",
+      "relation": "proposed",
+      "description": "Turing proposed the test in 1950.",
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "source": "neural network",
+      "target": "kepler-90i",
+      "relation": "discovered",
+      "description": "A neural network found this exoplanet.",
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "perceptron",
+      "target": "neural network",
+      "relation": "is a",
+      "description": "An early neural network.",
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "source": "frank rosenblatt",
+      "target": "perceptron",
+      "relation": "built",
+      "description": "Rosenblatt built the perceptron in 1958.",
+      "chunks": [
+        "07_ai_history::0"
+      ]
+    },
+    {
+      "source": "backpropagation",
+      "target": "neural network",
+      "relation": "trains",
+      "description": "Backprop trains multi-layer networks.",
+      "chunks": [
+        "07_ai_history::0",
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "deep learning",
+      "target": "machine learning",
+      "relation": "is a form of",
+      "description": "Deep learning is a kind of machine learning.",
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "alexnet",
+      "target": "neural network",
+      "relation": "is a",
+      "description": "AlexNet is a deep neural network.",
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "alexnet",
+      "target": "imagenet",
+      "relation": "won",
+      "description": "AlexNet won the ImageNet competition in 2012.",
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "alexnet",
+      "target": "deep learning",
+      "relation": "advanced",
+      "description": "AlexNet launched the deep-learning era.",
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "geoffrey hinton",
+      "target": "alexnet",
+      "relation": "built",
+      "description": "Hinton co-built AlexNet.",
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "geoffrey hinton",
+      "target": "turing award",
+      "relation": "won",
+      "description": "Hinton shared the 2018 Turing Award.",
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "ilya sutskever",
+      "target": "alexnet",
+      "relation": "built",
+      "description": "Sutskever co-built AlexNet.",
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "alex krizhevsky",
+      "target": "alexnet",
+      "relation": "built",
+      "description": "Krizhevsky co-built AlexNet.",
+      "chunks": [
+        "07_ai_history::1"
+      ]
+    },
+    {
+      "source": "yann lecun",
+      "target": "turing award",
+      "relation": "won",
+      "description": "LeCun shared the 2018 Turing Award.",
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "yoshua bengio",
+      "target": "turing award",
+      "relation": "won",
+      "description": "Bengio shared the 2018 Turing Award.",
+      "chunks": [
+        "07_ai_history::1",
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "transformer",
+      "target": "attention is all you need",
+      "relation": "was introduced in",
+      "description": "The 2017 paper introduced it.",
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "transformer",
+      "target": "attention",
+      "relation": "uses",
+      "description": "Attention is the core mechanism.",
+      "chunks": [
+        "07_ai_history::2",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "attention is all you need",
+      "target": "google",
+      "relation": "was published by",
+      "description": "Google researchers wrote the paper.",
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "google",
+      "target": "bert",
+      "relation": "built",
+      "description": "BERT is a Google language model.",
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "google",
+      "target": "deepmind",
+      "relation": "acquired",
+      "description": "Google bought DeepMind in 2014.",
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "large language models",
+      "target": "transformer",
+      "relation": "are built on",
+      "description": "LLMs use the transformer architecture.",
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "large language models",
+      "target": "deep learning",
+      "relation": "use",
+      "description": "LLMs are deep-learning systems.",
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "openai",
+      "target": "gpt",
+      "relation": "built",
+      "description": "GPT is OpenAI's family of models.",
+      "chunks": [
+        "07_ai_history::2"
+      ]
+    },
+    {
+      "source": "gpt",
+      "target": "large language models",
+      "relation": "is a",
+      "description": "GPT models are large language models.",
+      "chunks": [
+        "07_ai_history::2",
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "demis hassabis",
+      "relation": "was founded by",
+      "description": "Hassabis co-founded DeepMind.",
+      "chunks": [
+        "07_ai_history::3",
+        "08_ai_in_science::0",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "shane legg",
+      "relation": "was founded by",
+      "description": "Legg co-founded DeepMind.",
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "mustafa suleyman",
+      "relation": "was founded by",
+      "description": "Suleyman co-founded DeepMind.",
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "alphago",
+      "relation": "built",
+      "description": "AlphaGo is a DeepMind program.",
+      "chunks": [
+        "07_ai_history::3",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "alphafold",
+      "relation": "built",
+      "description": "AlphaFold is a DeepMind system.",
+      "chunks": [
+        "08_ai_in_science::0",
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "alphafold protein structure database",
+      "relation": "released",
+      "description": "Open structures for science.",
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "deepmind",
+      "target": "alphafold3",
+      "relation": "released",
+      "description": "AlphaFold3 came out in 2024.",
+      "chunks": [
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "demis hassabis",
+      "target": "deepmind",
+      "relation": "leads",
+      "description": "Hassabis is DeepMind's CEO.",
+      "chunks": [
+        "07_ai_history::3",
+        "08_ai_in_science::0",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "demis hassabis",
+      "target": "nobel prize in chemistry",
+      "relation": "won",
+      "description": "Hassabis shared the 2024 prize.",
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "alphago",
+      "target": "lee sedol",
+      "relation": "defeated",
+      "description": "AlphaGo beat the Go champion in 2016.",
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "alphago",
+      "target": "reinforcement learning",
+      "relation": "uses",
+      "description": "AlphaGo learned by reinforcement.",
+      "chunks": [
+        "07_ai_history::3"
+      ]
+    },
+    {
+      "source": "alphafold",
+      "target": "proteins",
+      "relation": "predicts structure of",
+      "description": "From amino-acid sequence.",
+      "chunks": [
+        "08_ai_in_science::0",
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "alphafold",
+      "target": "attention",
+      "relation": "uses",
+      "description": "AlphaFold uses attention and transformers.",
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "alphafold",
+      "target": "deep learning",
+      "relation": "uses",
+      "description": "AlphaFold is built on deep learning.",
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "alphafold",
+      "target": "machine learning",
+      "relation": "uses",
+      "description": "AlphaFold is a machine-learning system.",
+      "chunks": [
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "alphafold2",
+      "target": "casp14",
+      "relation": "won",
+      "description": "AlphaFold2 won the 2020 competition.",
+      "chunks": [
+        "08_ai_in_science::0"
+      ]
+    },
+    {
+      "source": "alphafold2",
+      "target": "alphafold",
+      "relation": "is a version of",
+      "description": "AlphaFold2 is the breakthrough version.",
+      "chunks": [
+        "08_ai_in_science::0"
+      ]
+    },
+    {
+      "source": "john jumper",
+      "target": "alphafold",
+      "relation": "led",
+      "description": "Jumper led the AlphaFold team.",
+      "chunks": [
+        "08_ai_in_science::0",
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "john jumper",
+      "target": "nobel prize in chemistry",
+      "relation": "won",
+      "description": "Jumper shared the 2024 prize.",
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "alphafold3",
+      "target": "dna",
+      "relation": "predicts interactions with",
+      "description": "It models protein-DNA interactions.",
+      "chunks": [
+        "08_ai_in_science::1",
+        "08_ai_in_science::2"
+      ]
+    },
+    {
+      "source": "david baker",
+      "target": "nobel prize in chemistry",
+      "relation": "won",
+      "description": "Baker shared the 2024 prize.",
+      "chunks": [
+        "08_ai_in_science::1"
+      ]
+    },
+    {
+      "source": "kepler space telescope",
+      "target": "exoplanet",
+      "relation": "found",
+      "description": "Kepler discovered many exoplanets.",
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    },
+    {
+      "source": "kepler-90i",
+      "target": "exoplanet",
+      "relation": "is an",
+      "description": "Kepler-90i orbits a distant star.",
+      "chunks": [
+        "08_ai_in_science::3"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk_id": "01_space_agencies::0",
+      "doc_id": "01_space_agencies",
+      "title": "Space Agencies and Their Organization",
+      "index": 0,
+      "text": "Space Agencies and Their Organization\nNASA, the National Aeronautics and Space Administration, is the civilian space agency of the United States. NASA was founded in 1958 in response to the launch of Sputnik by the Soviet Union. NASA operates several field centers. The Jet Propulsion Laboratory, known as JPL, is a federally funded research center managed by Caltech for NASA. JPL builds and operates robotic spacecraft, including the Mars rovers. The Johnson Space Center in Houston manages human spaceflight and trains astronauts. The Kennedy Space Center in Florida is the main launch site for NASA missions."
+    },
+    {
+      "chunk_id": "01_space_agencies::1",
+      "doc_id": "01_space_agencies",
+      "title": "Space Agencies and Their Organization",
+      "index": 1,
+      "text": "pace Center in Houston manages human spaceflight and trains astronauts. The Kennedy Space Center in Florida is the main launch site for NASA missions.\nThe European Space Agency, known as ESA, is an intergovernmental organization founded in 1975. ESA is headquartered in Paris and includes member states across Europe. ESA collaborates with NASA on many missions, including the International Space Station and the James Webb Space Telescope. The European Molecular Biology Laboratory, EMBL, is a separate European research organization, but ESA and EMBL both represent large multinational European science efforts."
+    },
+    {
+      "chunk_id": "01_space_agencies::2",
+      "doc_id": "01_space_agencies",
+      "title": "Space Agencies and Their Organization",
+      "index": 2,
+      "text": "Biology Laboratory, EMBL, is a separate European research organization, but ESA and EMBL both represent large multinational European science efforts.\nRoscosmos is the state space corporation of Russia and the successor to the Soviet space program. Roscosmos operates the Soyuz spacecraft, which carried astronauts and cosmonauts to the International Space Station for many years. The Soviet space program achieved the first artificial satellite, Sputnik, in 1957, and the first human in space, Yuri Gagarin, in 1961.\nSpaceX is a private American aerospace company founded by Elon Musk in 2002. SpaceX developed the Falcon 9 rocket and the Crew Dragon spacecraft. NASA contracts SpaceX to carry astronauts to the International Space Station under the Commercial Crew Program. SpaceX is based in California and competes with traditional aerospace contractors."
+    },
+    {
+      "chunk_id": "01_space_agencies::3",
+      "doc_id": "01_space_agencies",
+      "title": "Space Agencies and Their Organization",
+      "index": 3,
+      "text": "the International Space Station under the Commercial Crew Program. SpaceX is based in California and competes with traditional aerospace contractors.\nThe China National Space Administration, CNSA, runs China's space program, including the Tiangong space station and the Chang'e lunar missions. The Indian Space Research Organisation, ISRO, runs India's space program and operated the Chandrayaan lunar missions and the Mangalyaan Mars orbiter.\nThese agencies cooperate and compete. NASA, ESA, Roscosmos, the Canadian Space Agency, and the Japanese agency JAXA are the principal partners of the International Space Station."
+    },
+    {
+      "chunk_id": "02_human_spaceflight::0",
+      "doc_id": "02_human_spaceflight",
+      "title": "Human Spaceflight",
+      "index": 0,
+      "text": "Human Spaceflight\nThe Apollo program was a NASA project that landed humans on the Moon. Apollo 11 landed on the Moon in 1969, and Neil Armstrong became the first person to walk on the lunar surface. Buzz Aldrin joined Armstrong on the surface, while Michael Collins orbited above in the command module. The Apollo program used the Saturn V rocket, designed under the direction of Wernher von Braun. The Saturn V remains one of the most powerful rockets ever flown.\nAfter Apollo, NASA developed the Space Shuttle, a reusable spacecraft that flew from 1981 to 2011. The Space Shuttle carried satellites, science experiments, and crew, and it helped build the International Space Station. The Space Shuttle Columbia and the Space Shuttle Challenger were both lost in accidents, which reshaped NASA safety culture."
+    },
+    {
+      "chunk_id": "02_human_spaceflight::1",
+      "doc_id": "02_human_spaceflight",
+      "title": "Human Spaceflight",
+      "index": 1,
+      "text": "ernational Space Station. The Space Shuttle Columbia and the Space Shuttle Challenger were both lost in accidents, which reshaped NASA safety culture.\nThe International Space Station, abbreviated ISS, is a large orbiting laboratory. The ISS was assembled in orbit starting in 1998 and is operated by NASA, Roscosmos, ESA, JAXA, and the Canadian Space Agency. Astronauts live aboard the ISS for months at a time, conducting experiments in biology, physics, and medicine in microgravity. For years, the Russian Soyuz spacecraft was the only way to reach the ISS after the Space Shuttle retired."
+    },
+    {
+      "chunk_id": "02_human_spaceflight::2",
+      "doc_id": "02_human_spaceflight",
+      "title": "Human Spaceflight",
+      "index": 2,
+      "text": "ogy, physics, and medicine in microgravity. For years, the Russian Soyuz spacecraft was the only way to reach the ISS after the Space Shuttle retired.\nIn 2020, the SpaceX Crew Dragon carried NASA astronauts to the ISS, the first crewed orbital launch from American soil since the Space Shuttle. Crew Dragon launches on the Falcon 9 rocket built by SpaceX. This mission, called Demo-2, restored independent American access to the ISS and validated the Commercial Crew Program.\nThe Artemis program is NASA's effort to return humans to the Moon and eventually send astronauts to Mars. Artemis uses the Space Launch System rocket and the Orion spacecraft. Artemis aims to land the first woman and the next man near the lunar south pole."
+    },
+    {
+      "chunk_id": "02_human_spaceflight::3",
+      "doc_id": "02_human_spaceflight",
+      "title": "Human Spaceflight",
+      "index": 3,
+      "text": "Artemis uses the Space Launch System rocket and the Orion spacecraft. Artemis aims to land the first woman and the next man near the lunar south pole.\nAstronauts aboard the ISS study how microgravity affects the human body, including bone density, muscle loss, and gene expression. These biology experiments connect spaceflight to medical research on Earth."
+    },
+    {
+      "chunk_id": "03_mars_exploration::0",
+      "doc_id": "03_mars_exploration",
+      "title": "Robotic Mars Exploration",
+      "index": 0,
+      "text": "Robotic Mars Exploration\nThe Jet Propulsion Laboratory, JPL, has built every NASA Mars rover. The first was Sojourner, a small rover that landed in 1997 as part of the Mars Pathfinder mission. Sojourner proved that a wheeled robot could explore the Martian surface.\nIn 2004, NASA landed twin rovers, Spirit and Opportunity, to search for evidence of past water. Opportunity operated for nearly fifteen years, far beyond its planned mission. Both rovers found mineral evidence that liquid water once existed on Mars.\nCuriosity is a car-sized rover that landed in Gale Crater in 2012. Curiosity carries a nuclear power source and a chemistry laboratory. Curiosity discovered organic molecules and confirmed that ancient Mars could have supported microbial life."
+    },
+    {
+      "chunk_id": "03_mars_exploration::1",
+      "doc_id": "03_mars_exploration",
+      "title": "Robotic Mars Exploration",
+      "index": 1,
+      "text": "r power source and a chemistry laboratory. Curiosity discovered organic molecules and confirmed that ancient Mars could have supported microbial life.\nPerseverance landed in Jezero Crater in 2021. Perseverance is collecting rock samples that a future mission may return to Earth. Perseverance carried Ingenuity, a small helicopter that achieved the first powered, controlled flight on another planet. Ingenuity demonstrated that aerial vehicles can scout terrain ahead of a rover."
+    },
+    {
+      "chunk_id": "03_mars_exploration::2",
+      "doc_id": "03_mars_exploration",
+      "title": "Robotic Mars Exploration",
+      "index": 2,
+      "text": "that achieved the first powered, controlled flight on another planet. Ingenuity demonstrated that aerial vehicles can scout terrain ahead of a rover.\nMars rovers cannot be driven in real time because radio signals take many minutes to travel between Earth and Mars. To cope with this delay, JPL engineers gave the rovers autonomous navigation software called AutoNav. AutoNav uses onboard cameras and computer vision to detect rocks and hazards, then plans a safe path without waiting for commands from Earth. Perseverance uses machine learning and computer vision to drive itself across the surface faster than earlier rovers. This autonomy is a direct application of artificial intelligence to space exploration."
+    },
+    {
+      "chunk_id": "03_mars_exploration::3",
+      "doc_id": "03_mars_exploration",
+      "title": "Robotic Mars Exploration",
+      "index": 3,
+      "text": "to drive itself across the surface faster than earlier rovers. This autonomy is a direct application of artificial intelligence to space exploration.\nThe search for life on Mars connects planetary science to biology. Instruments on Curiosity and Perseverance look for biosignatures, the chemical traces that living organisms leave behind. Detecting such signatures would require understanding DNA, proteins, and the chemistry of life. In this way, Mars exploration links the space program to genetics and biotechnology research on Earth."
+    },
+    {
+      "chunk_id": "04_dna_and_genome::0",
+      "doc_id": "04_dna_and_genome",
+      "title": "DNA, Genes, and the Human Genome",
+      "index": 0,
+      "text": "DNA, Genes, and the Human Genome\nDeoxyribonucleic acid, known as DNA, is the molecule that stores genetic information in living cells. In 1953, James Watson and Francis Crick described the double helix structure of DNA. Their model relied on X-ray diffraction images produced by Rosalind Franklin and Maurice Wilkins at King's College London. Franklin's image, known as Photo 51, was critical evidence for the helical structure. Watson, Crick, and Wilkins received the Nobel Prize in Physiology or Medicine in 1962, but Franklin had died in 1958 and could not be awarded.\nDNA is made of four chemical bases: adenine, thymine, guanine, and cytosine. The sequence of these bases encodes genes, and genes provide the instructions for building proteins. The process of reading a gene to build a protein involves messenger RNA, a molecule that carries genetic instructions out of the cell nucleus."
+    },
+    {
+      "chunk_id": "04_dna_and_genome::1",
+      "doc_id": "04_dna_and_genome",
+      "title": "DNA, Genes, and the Human Genome",
+      "index": 1,
+      "text": "oteins. The process of reading a gene to build a protein involves messenger RNA, a molecule that carries genetic instructions out of the cell nucleus.\nThe Human Genome Project was an international effort to read the entire sequence of human DNA. The project began in 1990 and was largely completed in 2003. Francis Collins led the public Human Genome Project at the National Institutes of Health. A private company called Celera Genomics, led by Craig Venter, raced the public effort using a method called shotgun sequencing. The Human Genome Project produced the first reference map of all human genes."
+    },
+    {
+      "chunk_id": "04_dna_and_genome::2",
+      "doc_id": "04_dna_and_genome",
+      "title": "DNA, Genes, and the Human Genome",
+      "index": 2,
+      "text": "enter, raced the public effort using a method called shotgun sequencing. The Human Genome Project produced the first reference map of all human genes.\nDNA sequencing technology has advanced rapidly since then. Modern sequencing machines can read a person's genome in a single day, enabling personalized medicine. Analyzing these enormous datasets requires bioinformatics, a field that combines biology with computer science and statistics. Bioinformatics uses algorithms and increasingly machine learning to find patterns in genetic data.\nUnderstanding DNA underpins much of modern biotechnology. Gene editing tools like CRISPR rewrite DNA sequences, and messenger RNA vaccines use the cell's own protein-building machinery. The structure that Watson, Crick, and Franklin helped reveal is the foundation for genetics, medicine, and the biotechnology industry."
+    },
+    {
+      "chunk_id": "05_crispr_gene_editing::0",
+      "doc_id": "05_crispr_gene_editing",
+      "title": "CRISPR and Gene Editing",
+      "index": 0,
+      "text": "CRISPR and Gene Editing\nCRISPR is a gene-editing technology that allows scientists to change DNA with great precision. The full name is CRISPR-Cas9. CRISPR refers to repeated sequences found in bacteria, and Cas9 is an enzyme that cuts DNA. Bacteria naturally use CRISPR as an immune system to destroy invading viruses.\nIn 2012, Jennifer Doudna of the University of California, Berkeley, and Emmanuelle Charpentier showed that CRISPR-Cas9 could be programmed to cut any chosen DNA sequence. This discovery turned a bacterial defense system into a general tool for editing genes. Doudna and Charpentier received the Nobel Prize in Chemistry in 2020 for developing this method of genome editing."
+    },
+    {
+      "chunk_id": "05_crispr_gene_editing::1",
+      "doc_id": "05_crispr_gene_editing",
+      "title": "CRISPR and Gene Editing",
+      "index": 1,
+      "text": "o a general tool for editing genes. Doudna and Charpentier received the Nobel Prize in Chemistry in 2020 for developing this method of genome editing.\nFeng Zhang, a scientist at the Broad Institute of MIT and Harvard, demonstrated that CRISPR-Cas9 works in human and other mammalian cells. This led to a long patent dispute between the University of California and the Broad Institute over who invented key applications of CRISPR.\nCRISPR works by using a guide RNA to direct the Cas9 enzyme to a specific location in the genome. Once there, Cas9 cuts the DNA, and the cell's repair machinery can disable a gene or insert a new sequence. Because guide RNA can be designed for almost any target, CRISPR is far cheaper and easier than earlier gene-editing methods."
+    },
+    {
+      "chunk_id": "05_crispr_gene_editing::2",
+      "doc_id": "05_crispr_gene_editing",
+      "title": "CRISPR and Gene Editing",
+      "index": 2,
+      "text": "or insert a new sequence. Because guide RNA can be designed for almost any target, CRISPR is far cheaper and easier than earlier gene-editing methods.\nCRISPR has many applications. In medicine, CRISPR therapies aim to treat genetic diseases such as sickle cell anemia and beta thalassemia by editing a patient's own cells. In agriculture, CRISPR can produce crops that resist disease or drought. Researchers also use CRISPR to study gene function by switching genes on or off."
+    },
+    {
+      "chunk_id": "05_crispr_gene_editing::3",
+      "doc_id": "05_crispr_gene_editing",
+      "title": "CRISPR and Gene Editing",
+      "index": 3,
+      "text": "agriculture, CRISPR can produce crops that resist disease or drought. Researchers also use CRISPR to study gene function by switching genes on or off.\nGene editing raises ethical questions, especially when applied to human embryos, because such edits could be inherited by future generations. The scientific community has called for caution and oversight. CRISPR depends on a deep understanding of DNA, the molecule whose double helix structure was revealed by Watson, Crick, and Franklin, and it stands alongside messenger RNA technology as a pillar of modern biotechnology."
+    },
+    {
+      "chunk_id": "06_mrna_vaccines::0",
+      "doc_id": "06_mrna_vaccines",
+      "title": "Messenger RNA and Vaccines",
+      "index": 0,
+      "text": "Messenger RNA and Vaccines\nMessenger RNA, abbreviated mRNA, is a molecule that carries genetic instructions from DNA to the part of the cell that builds proteins. In a normal cell, mRNA tells the ribosome which protein to make. Scientists realized that if they could deliver a synthetic mRNA into the body, they could instruct cells to produce a chosen protein, such as a piece of a virus that trains the immune system.\nKatalin Kariko and Drew Weissman spent decades developing the science behind mRNA medicine. Working at the University of Pennsylvania, they discovered how to modify the building blocks of mRNA so that it would not trigger a harmful inflammatory response. This modification, made in 2005, was the key breakthrough that made mRNA vaccines possible. Kariko and Weissman received the Nobel Prize in Physiology or Medicine in 2023."
+    },
+    {
+      "chunk_id": "06_mrna_vaccines::1",
+      "doc_id": "06_mrna_vaccines",
+      "title": "Messenger RNA and Vaccines",
+      "index": 1,
+      "text": "de in 2005, was the key breakthrough that made mRNA vaccines possible. Kariko and Weissman received the Nobel Prize in Physiology or Medicine in 2023.\nWhen the COVID-19 pandemic began, mRNA technology enabled vaccines to be developed in record time. The company BioNTech, where Katalin Kariko served as a senior executive, partnered with Pfizer to produce an mRNA vaccine against the coronavirus. The American company Moderna developed a competing mRNA vaccine. Both vaccines deliver mRNA that codes for the spike protein of the virus, prompting the immune system to recognize and fight the real virus.\nThe mRNA in these vaccines is wrapped in tiny fat bubbles called lipid nanoparticles, which protect the fragile molecule and help it enter cells. After the mRNA delivers its instructions, the body breaks it down, and it does not change a person's DNA."
+    },
+    {
+      "chunk_id": "06_mrna_vaccines::2",
+      "doc_id": "06_mrna_vaccines",
+      "title": "Messenger RNA and Vaccines",
+      "index": 2,
+      "text": "he fragile molecule and help it enter cells. After the mRNA delivers its instructions, the body breaks it down, and it does not change a person's DNA.\nThe success of mRNA vaccines opened the door to many new treatments. Researchers are now testing mRNA vaccines against cancer, influenza, and other diseases. Like CRISPR gene editing, mRNA medicine grows directly out of the understanding of DNA and proteins, and it represents one of the most important advances in modern biotechnology. The work of Kariko and Weissman shows how decades of basic research can suddenly transform global health."
+    },
+    {
+      "chunk_id": "07_ai_history::0",
+      "doc_id": "07_ai_history",
+      "title": "A Short History of Artificial Intelligence",
+      "index": 0,
+      "text": "A Short History of Artificial Intelligence\nArtificial intelligence is the field of building machines that can perform tasks requiring human-like reasoning. In 1950, Alan Turing proposed the Turing Test as a way to judge whether a machine could think. The term artificial intelligence was coined at the Dartmouth workshop in 1956, which is often called the founding event of the field.\nEarly AI used hand-written rules, but a different approach drew inspiration from the brain. An artificial neural network is a model made of simple connected units, loosely modeled on neurons. In 1958, Frank Rosenblatt built the perceptron, an early neural network. Progress stalled for years until researchers developed the backpropagation algorithm for training multi-layer networks."
+    },
+    {
+      "chunk_id": "07_ai_history::1",
+      "doc_id": "07_ai_history",
+      "title": "A Short History of Artificial Intelligence",
+      "index": 1,
+      "text": "tron, an early neural network. Progress stalled for years until researchers developed the backpropagation algorithm for training multi-layer networks.\nThe modern era of deep learning began around 2012. A neural network called AlexNet, built by Alex Krizhevsky, Ilya Sutskever, and Geoffrey Hinton, won the ImageNet image-recognition competition by a wide margin. AlexNet showed that deep neural networks trained on large datasets and graphics processing units could outperform older methods. Geoffrey Hinton, Yann LeCun, and Yoshua Bengio are often called the godfathers of deep learning, and the three shared the Turing Award in 2018."
+    },
+    {
+      "chunk_id": "07_ai_history::2",
+      "doc_id": "07_ai_history",
+      "title": "A Short History of Artificial Intelligence",
+      "index": 2,
+      "text": "thods. Geoffrey Hinton, Yann LeCun, and Yoshua Bengio are often called the godfathers of deep learning, and the three shared the Turing Award in 2018.\nIn 2017, researchers at Google introduced the transformer architecture in a paper titled Attention Is All You Need. The transformer uses a mechanism called attention to process sequences of words in parallel. Transformers became the foundation for large language models. Google built a model called BERT, and the company OpenAI built the GPT series of models. These large language models are trained on enormous amounts of text and can write, translate, and answer questions."
+    },
+    {
+      "chunk_id": "07_ai_history::3",
+      "doc_id": "07_ai_history",
+      "title": "A Short History of Artificial Intelligence",
+      "index": 3,
+      "text": "AI built the GPT series of models. These large language models are trained on enormous amounts of text and can write, translate, and answer questions.\nDeepMind is an AI research company founded in London in 2010 by Demis Hassabis, Shane Legg, and Mustafa Suleyman. Google acquired DeepMind in 2014. DeepMind built AlphaGo, a program that defeated the world champion Lee Sedol at the game of Go in 2016. AlphaGo combined deep neural networks with reinforcement learning and tree search.\nThese advances in deep learning, transformers, and reinforcement learning are not limited to games and language. The same techniques are now transforming biology, medicine, and space exploration."
+    },
+    {
+      "chunk_id": "08_ai_in_science::0",
+      "doc_id": "08_ai_in_science",
+      "title": "Artificial Intelligence Transforms Science",
+      "index": 0,
+      "text": "Artificial Intelligence Transforms Science\nArtificial intelligence has become a powerful tool across the sciences, connecting fields that once seemed unrelated. Two of the clearest examples link AI to biology and to space exploration.\nThe most celebrated example is AlphaFold. AlphaFold is an AI system built by DeepMind that predicts the three-dimensional structure of proteins from their amino-acid sequence. Predicting protein structure had been an unsolved problem in biology for fifty years, because a protein folds into a complex shape that determines its function. In 2020, AlphaFold2 achieved astonishing accuracy at the CASP14 competition, effectively solving the protein-folding problem. John Jumper led the AlphaFold team, and Demis Hassabis, the chief executive of DeepMind, guided the effort."
+    },
+    {
+      "chunk_id": "08_ai_in_science::1",
+      "doc_id": "08_ai_in_science",
+      "title": "Artificial Intelligence Transforms Science",
+      "index": 1,
+      "text": "ively solving the protein-folding problem. John Jumper led the AlphaFold team, and Demis Hassabis, the chief executive of DeepMind, guided the effort.\nAlphaFold used the same deep learning ideas, including attention and transformers, that power modern language models. DeepMind released the AlphaFold Protein Structure Database in partnership with the European Molecular Biology Laboratory, making predicted structures for nearly every known protein freely available to scientists. In 2024, Demis Hassabis and John Jumper shared the Nobel Prize in Chemistry with the biochemist David Baker for protein structure prediction and design. AlphaFold shows how an AI company best known for the game-playing program AlphaGo made a landmark contribution to genetics and medicine. In 2024, DeepMind also released AlphaFold3, which predicts how proteins interact with DNA, RNA, and other molecules."
+    },
+    {
+      "chunk_id": "08_ai_in_science::2",
+      "doc_id": "08_ai_in_science",
+      "title": "Artificial Intelligence Transforms Science",
+      "index": 2,
+      "text": "ibution to genetics and medicine. In 2024, DeepMind also released AlphaFold3, which predicts how proteins interact with DNA, RNA, and other molecules.\nMachine learning also advances genetics and drug discovery. Bioinformatics researchers use neural networks to read DNA, predict which genes cause disease, and design new medicines. The same statistical methods that recognize images can recognize patterns in genomes."
+    },
+    {
+      "chunk_id": "08_ai_in_science::3",
+      "doc_id": "08_ai_in_science",
+      "title": "Artificial Intelligence Transforms Science",
+      "index": 3,
+      "text": "NA, predict which genes cause disease, and design new medicines. The same statistical methods that recognize images can recognize patterns in genomes.\nArtificial intelligence is equally important in space exploration. NASA's Mars rovers, including Perseverance, use computer vision and machine learning in their AutoNav system to drive themselves safely across the Martian surface without waiting for commands from Earth. Astronomers use neural networks to sift through telescope data. In 2017, researchers working with NASA's Kepler space telescope used a neural network to discover a previously hidden exoplanet, Kepler-90i, in a distant solar system. These examples show that the deep learning revolution, born in image recognition and games, now reaches from the structure of proteins to the surface of Mars."
+    }
+  ],
+  "community_summaries": {},
+  "stats": {
+    "entities": 116,
+    "relations": 131,
+    "documents": 8,
+    "chunks": 30,
+    "communities": 16
+  }
+}

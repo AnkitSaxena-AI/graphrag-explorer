@@ -1,0 +1,11 @@
+Messenger RNA and Vaccines
+
+Messenger RNA, abbreviated mRNA, is a molecule that carries genetic instructions from DNA to the part of the cell that builds proteins. In a normal cell, mRNA tells the ribosome which protein to make. Scientists realized that if they could deliver a synthetic mRNA into the body, they could instruct cells to produce a chosen protein, such as a piece of a virus that trains the immune system.
+
+Katalin Kariko and Drew Weissman spent decades developing the science behind mRNA medicine. Working at the University of Pennsylvania, they discovered how to modify the building blocks of mRNA so that it would not trigger a harmful inflammatory response. This modification, made in 2005, was the key breakthrough that made mRNA vaccines possible. Kariko and Weissman received the Nobel Prize in Physiology or Medicine in 2023.
+
+When the COVID-19 pandemic began, mRNA technology enabled vaccines to be developed in record time. The company BioNTech, where Katalin Kariko served as a senior executive, partnered with Pfizer to produce an mRNA vaccine against the coronavirus. The American company Moderna developed a competing mRNA vaccine. Both vaccines deliver mRNA that codes for the spike protein of the virus, prompting the immune system to recognize and fight the real virus.
+
+The mRNA in these vaccines is wrapped in tiny fat bubbles called lipid nanoparticles, which protect the fragile molecule and help it enter cells. After the mRNA delivers its instructions, the body breaks it down, and it does not change a person's DNA.
+
+The success of mRNA vaccines opened the door to many new treatments. Researchers are now testing mRNA vaccines against cancer, influenza, and other diseases. Like CRISPR gene editing, mRNA medicine grows directly out of the understanding of DNA and proteins, and it represents one of the most important advances in modern biotechnology. The work of Kariko and Weissman shows how decades of basic research can suddenly transform global health.

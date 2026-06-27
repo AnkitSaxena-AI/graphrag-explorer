@@ -1,0 +1,13 @@
+Robotic Mars Exploration
+
+The Jet Propulsion Laboratory, JPL, has built every NASA Mars rover. The first was Sojourner, a small rover that landed in 1997 as part of the Mars Pathfinder mission. Sojourner proved that a wheeled robot could explore the Martian surface.
+
+In 2004, NASA landed twin rovers, Spirit and Opportunity, to search for evidence of past water. Opportunity operated for nearly fifteen years, far beyond its planned mission. Both rovers found mineral evidence that liquid water once existed on Mars.
+
+Curiosity is a car-sized rover that landed in Gale Crater in 2012. Curiosity carries a nuclear power source and a chemistry laboratory. Curiosity discovered organic molecules and confirmed that ancient Mars could have supported microbial life.
+
+Perseverance landed in Jezero Crater in 2021. Perseverance is collecting rock samples that a future mission may return to Earth. Perseverance carried Ingenuity, a small helicopter that achieved the first powered, controlled flight on another planet. Ingenuity demonstrated that aerial vehicles can scout terrain ahead of a rover.
+
+Mars rovers cannot be driven in real time because radio signals take many minutes to travel between Earth and Mars. To cope with this delay, JPL engineers gave the rovers autonomous navigation software called AutoNav. AutoNav uses onboard cameras and computer vision to detect rocks and hazards, then plans a safe path without waiting for commands from Earth. Perseverance uses machine learning and computer vision to drive itself across the surface faster than earlier rovers. This autonomy is a direct application of artificial intelligence to space exploration.
+
+The search for life on Mars connects planetary science to biology. Instruments on Curiosity and Perseverance look for biosignatures, the chemical traces that living organisms leave behind. Detecting such signatures would require understanding DNA, proteins, and the chemistry of life. In this way, Mars exploration links the space program to genetics and biotechnology research on Earth.
