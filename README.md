@@ -3,7 +3,7 @@
 > Documents → an LLM-extracted **knowledge graph** → **multi-hop, cited answers** with an interactive network view.
 > The sophisticated cousin of vanilla RAG — it can *connect* facts across documents, not just retrieve isolated passages.
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](REPLACE_WITH_STREAMLIT_URL)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://graphrag-explorer-modzitldqom4yuiye24q3u.streamlit.app)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![LangChain](https://img.shields.io/badge/LangChain-Groq-1C3C3C?logo=langchain&logoColor=white)](https://python.langchain.com/)
 [![NetworkX](https://img.shields.io/badge/Graph-NetworkX-orange)](https://networkx.org/)
